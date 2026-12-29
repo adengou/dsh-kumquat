@@ -1,5 +1,9 @@
 # 更新记录
 
+## 0.1.2
+
+- 合并 Gitee 主仓的 README dsh.so 徽章与作者徽单；运行时与 0.1.1 相同（含 DSH 0.3.x 路由鉴权修复）。
+
 ## 0.1.1
 
 - 适配 DSH 0.3.x：新宿主移除了 `Connection.requestRejection`，改由 WebServer 路由自身的 `auth` 策略鉴权；旧门禁不再返回 503 `unavailable`，修复面板接口全被拦截导致的「FFmpeg 没装上」误报。
