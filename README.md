@@ -4,6 +4,11 @@
 [![license](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
 [![GitHub](https://img.shields.io/badge/GitHub-adengou%2Fdsh--kumquat-181717?logo=github)](https://github.com/adengou/dsh-kumquat)
 [![Gitee 镜像](https://img.shields.io/badge/Gitee%20%E9%95%9C%E5%83%8F-adengou%2Fdsh--kumquat-c71d23)](https://gitee.com/adengou/dsh-kumquat)
+[![dsh.so risk](https://cdn.dsh.so/badge/dsh-kumquat.svg)](https://www.dsh.so/artifact/dsh-kumquat/?ref=badge)
+[![dsh.so install · dsh 0.2.2-rc.5](https://cdn.dsh.so/badge/install/dsh-kumquat@0.2.2-rc.5.svg)](https://www.dsh.so/artifact/dsh-kumquat/?ref=badge-install)
+[![dsh.so install · dsh 0.2.2-rc.3](https://cdn.dsh.so/badge/install/dsh-kumquat@0.2.2-rc.3.svg)](https://www.dsh.so/artifact/dsh-kumquat/?ref=badge-install)
+
+> dsh.so 是独立社区项目，与 DeepSeek AI 无隶属或背书关系；徽章由 dsh.so 维护，嵌入链接带 `?ref=` 归因参数。
 
 DeepSeek Harness 的媒体插件：**视频格式转换**、**音频格式转换**、**视频取景做 GIF**，产物出厂前自动验收。
 
@@ -118,6 +123,14 @@ test/         单元与端到端
 design/       设计稿与界面稿
 docs/         插件详情页、验证记录
 ```
+
+## 作者
+
+[![author](https://img.shields.io/badge/author-adengou-2fbf82)](https://gitee.com/adengou)
+[![Gitee](https://img.shields.io/badge/Gitee-adengou-c71d23)](https://gitee.com/adengou)
+[![GitHub](https://img.shields.io/badge/GitHub-adengou-181717?logo=github)](https://github.com/adengou)
+[![npm](https://img.shields.io/badge/npm-dsh--kumquat-cb3837?logo=npm)](https://www.npmjs.com/package/dsh-kumquat)
+[![dsh.so](https://img.shields.io/badge/dsh.so-dsh--kumquat-1f2937)](https://www.dsh.so/artifact/dsh-kumquat/)
 
 ## License
 
