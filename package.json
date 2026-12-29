@@ -1,6 +1,6 @@
 {
   "name": "dsh-kumquat",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "type": "module",
   "description": "DSH plugin: format conversion and video-to-GIF, with built-in verification.",
   "license": "MIT",

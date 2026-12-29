@@ -1,4 +1,4 @@
-﻿/**
+/**
  * Kumquat Host plugin.
  *
  * The bundle's Host half does two things:
@@ -27,8 +27,7 @@ import { createProgressTable } from './progress.js'
 import { createRouter, ROUTE_PREFIX } from './routes.js'
 import { createServiceProvider } from './service.js'
 
-/** Status the route answers when the Web transport cannot authenticate callers. */
-const UNAVAILABLE = 503
+/** Status the route answered when the legacy Web transport could not authenticate callers. */
 
 /**
  * Create one caller logger that never receives configuration values.
@@ -163,7 +162,10 @@ export async function apply(ctx, config) {
      */
     function authorize(request) {
       const connection = webCtx.get('connection')
-      if (connection === undefined || typeof connection.requestRejection !== 'function') return UNAVAILABLE
+      // DSH 0.3 removed Connection.requestRejection; WebServer now admits
+      // routes through its own `auth` policy (default: required Peer). Keep
+      // the old Connection gate only when an older host still provides it.
+      if (connection === undefined || typeof connection.requestRejection !== 'function') return undefined
       return connection.requestRejection(request)
     }
 

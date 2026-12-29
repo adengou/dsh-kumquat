@@ -1,5 +1,9 @@
 # 更新记录
 
+## 0.1.1
+
+- 适配 DSH 0.3.x：新宿主移除了 `Connection.requestRejection`，改由 WebServer 路由自身的 `auth` 策略鉴权；旧门禁不再返回 503 `unavailable`，修复面板接口全被拦截导致的「FFmpeg 没装上」误报。
+
 ## 0.1.0
 
 首个稳定版本：汇总 0.0.46 之后的全部修复。

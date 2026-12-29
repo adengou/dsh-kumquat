@@ -148,18 +148,18 @@ test('接线后 capabilities 返回 200，宿主不崩', async () => {
   harness.dispose()
 })
 
-test('没有 Connection 服务时按未认证处理，不注册无门槛入口', async () => {
+test('DSH 0.3 没有旧 Connection 门禁时，把鉴权交给 WebServer 路由', async () => {
   const harness = fakeContext()
   await apply(harness.ctx)
 
   const response = await invoke(harness.routes[0], { url: `${ROUTE_PREFIX}/balance` })
 
-  assert.equal(response.status, 503)
-  assert.equal(response.body, 'unavailable')
+  assert.notEqual(response.status, 503)
+  assert.notEqual(response.body, 'unavailable')
   harness.dispose()
 })
 
-test('Connection 拒绝请求时原样返回 401 / 403', async () => {
+test('Connection 仍保留旧接口时继续沿用它的拒绝结果', async () => {
   const harness = fakeContext({ connection: { requestRejection: () => 401 } })
   await apply(harness.ctx)
 
